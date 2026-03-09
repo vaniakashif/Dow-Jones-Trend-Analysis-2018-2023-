@@ -124,7 +124,4 @@ Libraries  : pandas, numpy, matplotlib, seaborn
 Data       : Yahoo Finance dataset (Kaggle)
 ```
 
----
 
-> Built as a self-directed learning project in quantitative finance and financial data analysis.
-> Completed with AI assistance (Claude by Anthropic) as a guided learning exercise.
